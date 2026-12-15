@@ -30,7 +30,7 @@ Hay caminos distintos y no se parecen. La tabla de decisión completa, por inten
 
 - **La imagen cobra vida sola** (la cámara se acerca, el humo sube, el pelo se mueve): `video.desde_imagen`, con la imagen como fotograma de arranque.
 - **Que se mueva como este otro video** (copiar el movimiento de un clip que te pasaron, un baile, un movimiento de cámara): `video.copiar_movimiento`, con las imágenes y exactamente un video de referencia.
-- **Cambiar el producto de un video por el tuyo**: `video.reemplazar_objeto`, una intención opcional. No todos los proveedores la tienen; `proveedores` dice si el tuyo sí.
+- **Cambiar el producto de un video por el tuyo**: `video.reemplazar_objeto`, una intención opcional. No todos los proveedores la tienen; `proveedores` dice si el tuyo sí. La ruta abierta (`local`) no la tiene de forma fiable: ahí la salida honesta es editar un cuadro con `imagen.editar` y volver a animarlo con `video.desde_imagen`, y decir que es otro video.
 
 Reemplazar objeto o copiar movimiento, solo sobre un video propio o con licencia. El clip de otro no entra.
 - **El video ya existe y solo hay que cambiarle la proporción o la calidad**: `video.reencuadrar` o `video.escalar` (paso 4).
@@ -72,6 +72,7 @@ En `trabajo/<fecha>-animar-<slug>/`:
 - El video, con su duración y su proporción en el nombre: `packshot-05s-9x16.mp4`.
 - `prompts.md` — el prompt de movimiento exacto y la intención usada, para repetir el que funcionó.
 - `costo.md` (opcional) — si el proveedor dio el costo, qué se generó y cuánto fue. Es informativo.
+- Copia del video con la marca de agua en `con-marca/` (activa por defecto; el agente explica cómo cambiarla por tu logo o apagarla).
 
 ## Reglas
 

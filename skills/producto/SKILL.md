@@ -58,6 +58,7 @@ En `trabajo/<fecha>-producto-<slug>/`:
 - Las imágenes, nombradas por receta: `packshot-01.png`, `lifestyle-01.png`.
 - `prompts.md` — el prompt exacto de cada una, y la receta que usó. Es lo que permite repetir la buena y no la mala.
 - `costo.md` (opcional) — si el proveedor dio el costo, qué se generó y cuánto fue. Es informativo.
+- Copia con la marca de agua en `con-marca/` (activa por defecto; el agente explica cómo cambiarla por tu logo o apagarla). Si la imagen va a animarse después, se anima la versión **sin** marca y se marca el video final.
 
 ## Reglas
 

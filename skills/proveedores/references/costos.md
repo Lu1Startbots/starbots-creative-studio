@@ -35,6 +35,20 @@ Y nada más. Sin pregunta al final, sin esperar respuesta.
 - **Qué mueve el precio:** modelo y resolución, según su documentación.
 - El MCP y la app comparten el mismo saldo.
 
+### Local (modelos abiertos en tu PC)
+
+- **Consultar sin generar:** no hace falta: no hay cobro por llamada.
+- **Saldo:** no existe. Lo que se gasta es tiempo de GPU y electricidad.
+- **Qué mueve el tiempo:** resolución, cuadros, pasos de muestreo y tamaño del modelo (14B contra 5B). Un video puede tardar muchos minutos; dilo antes.
+- **Cómo se dice:** "Local, sin costo por llamada; en tu GPU tarda unos minutos." Sin cifras de tiempo inventadas: si no sabes cuánto tarda en esa GPU, dilo así.
+
+### Por uso (fal, Replicate, Runware, Modal)
+
+- **Consultar sin generar:** el precio está en la página de cada modelo en el host; no hay una consulta estándar previa en este plugin.
+- **Saldo:** en el panel de cada host.
+- **Qué mueve el precio:** por imagen, por segundo de video o por segundo de GPU, según el host y el modelo.
+- **Créditos de prueba:** si la persona los tiene, no los gastes sin que lo diga.
+
 ### OpenAI
 
 - **Consultar sin generar:** no existe.

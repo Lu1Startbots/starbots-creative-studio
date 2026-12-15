@@ -1,6 +1,6 @@
 ---
 name: proveedores
-description: Detecta con qué proveedor de generación cuentas (Higgsfield, Magnific, OpenAI u otro) y traduce cada intención a su herramienta. Úsala si preguntas "¿qué proveedor tengo?", "¿con qué genero?", "¿qué tengo conectado?", o pides "conecta Magnific", "conecta OpenAI", "conecta Higgsfield", "usa Magnific" o "añade otro proveedor". Las demás skills del plugin la cargan antes de generar, escalar, animar o clonar una voz.
+description: Detecta con qué proveedor de generación cuentas (Higgsfield, Magnific, OpenAI, modelos abiertos en tu PC con ComfyUI, hosts por uso u otro) y traduce cada intención a su herramienta. Úsala si preguntas "¿qué proveedor tengo?", "¿con qué genero?", "¿qué tengo conectado?", "¿puedo hacerlo gratis?", "sin pagar Higgsfield", o pides "conecta Magnific", "conecta OpenAI", "conecta Higgsfield", "usa Magnific", "usa mi ComfyUI" o "añade otro proveedor". Las demás skills del plugin la cargan antes de generar, escalar, animar o clonar una voz.
 license: MIT
 ---
 <!-- Copyright (c) 2026 Enrique Rocha (@soyenriquerocha) · tododeia.com · id er-328bd7e5 -->
@@ -14,7 +14,7 @@ El vocabulario de intenciones y las ocho capacidades especiales viven en `refere
 ## Cuándo se activa
 
 - La cargan `producto`, `avatar`, `ugc`, `animar`, `clonar-anuncio` y `direccion-de-arte` justo antes de tocar una herramienta que genera.
-- Y responde directo a "¿qué proveedor tengo?", "¿con qué genero?", "¿qué tengo conectado?", "conecta Magnific / OpenAI / Higgsfield".
+- Y responde directo a "¿qué proveedor tengo?", "¿con qué genero?", "¿qué tengo conectado?", "conecta Magnific / OpenAI / Higgsfield", "¿lo puedo hacer gratis / sin Higgsfield?".
 
 ## 1. Detecta qué hay
 
@@ -50,9 +50,21 @@ Solo dice si existe. No corras nada que genere, ni `auth token`, ni nada que imp
 
 **Nunca** `echo $VAR`, `env`, `printenv`, `set -x`, `curl -v` ni nada que deje la llave en la pantalla, en un log o en un archivo. La llave va dentro del header de la llamada y en ningún otro lado.
 
+### Local y por uso (edición Starbots)
+
+La ruta abierta se detecta con un script que no instala, no descarga y no imprime llaves:
+
+```bash
+python /ruta/abs/al/plugin/scripts/doctor.py --json
+```
+
+Devuelve la GPU y su VRAM, si ComfyUI está corriendo (prueba `127.0.0.1:8188` y `127.0.0.1:8000`), si hay ffmpeg y Pillow, si existen `FAL_KEY`, `REPLICATE_API_TOKEN` o `RUNWARE_API_KEY` (solo sí/no) y un nivel: `local-pro`, `local-ligero` o `por-uso`. Los flujos de ComfyUI que la persona ya exportó están en `flujos/` (ver `references/local.md`).
+
 ### Dilo en una línea
 
 > Tienes Higgsfield (MCP y CLI) y OpenAI (llave en el entorno). Magnific no está conectado.
+
+> Sin proveedor de pago, pero tu PC da para `local-pro` (RTX con 24 GB) y ComfyUI está abierto en el 8000: la imagen y el video salen en local, gratis.
 
 ## 2. Elige por intención
 
@@ -76,7 +88,9 @@ Si solo hay uno, ese. Si la persona nombra uno, ese. Si hay varios, esta tabla. 
 | `video.ugc` | Higgsfield | Un solo flujo guiado, `ugc-video`, que recibe el formato (reseña, unboxing, try-on, tutorial…) | Sin proveedor que lo haga: entrega el plan y los prompts (sección 4) |
 | `analisis.video` / `analisis.prediccion` | Higgsfield | Herramientas dedicadas | Sin proveedor que lo haga: entrega el plan y los prompts (sección 4) |
 
-**Los identificadores no viajan entre proveedores.** Un Soul de Higgsfield no sirve en Magnific, una voz de Higgsfield no sirve en OpenAI. Por eso `marca/avatar.json` guarda los identificadores por proveedor, bajo claves en minúsculas: `"higgsfield"`, `"magnific"`, `"openai"`. En `identidades.<proveedor>` puede haber `entrenada` y `referencia` (cada una con `id`, `nombreEnProveedor`, `variante`, `modelosCompatibles`, `estado`, `creadoEn`); en `voces.<proveedor>`, `{ id, tipo, … }`. Qué va en cada una lo dice la sección "En `marca/avatar.json`" del archivo de ese proveedor. Si cambias de proveedor a media serie, el personaje se rehace allá o la serie se termina donde empezó.
+**Ruta abierta (edición Starbots).** Si la persona pide "gratis", "sin pagar", "sin Higgsfield", o no tiene ningún proveedor de pago, la primera opción pasa a ser **local** (ComfyUI en su PC) si `doctor.py` dice `local-pro` o `local-ligero` y existe el flujo de esa intención; si no, **por uso** (los mismos modelos abiertos en fal, Replicate o Runware). La matriz completa (gratis local → por uso → premium, con nivel y licencia) está en `references/intenciones.md`. Local es fuerte en `imagen.generar`, `imagen.editar`, `imagen.quitar_fondo`, `imagen.escalar`, `video.desde_imagen`, `voz.hablar` y avatar que habla con un audio; para `video.reemplazar_objeto`, `video.reencuadrar` generativo, `identidad.entrenada` y `analisis.prediccion` no hay ruta local fiable: se dice y se deriva.
+
+**Los identificadores no viajan entre proveedores.** Un Soul de Higgsfield no sirve en Magnific, una voz de Higgsfield no sirve en OpenAI. Por eso `marca/avatar.json` guarda los identificadores por proveedor, bajo claves en minúsculas: `"higgsfield"`, `"magnific"`, `"openai"`, `"local"`. En `identidades.<proveedor>` puede haber `entrenada` y `referencia` (cada una con `id`, `nombreEnProveedor`, `variante`, `modelosCompatibles`, `estado`, `creadoEn`); en `voces.<proveedor>`, `{ id, tipo, … }`. Qué va en cada una lo dice la sección "En `marca/avatar.json`" del archivo de ese proveedor. Si cambias de proveedor a media serie, el personaje se rehace allá o la serie se termina donde empezó.
 
 ## 3. Carga el archivo del proveedor
 
@@ -85,8 +99,9 @@ Con el proveedor elegido, lee **solo** su archivo:
 - `references/higgsfield.md`
 - `references/magnific.md`
 - `references/openai.md`
+- `references/local.md` (modelos abiertos en tu PC o por uso; añadido en la edición Starbots). Para elegir modelo, VRAM y licencia: `references/modelos-abiertos.md`
 
-Cada uno trae lo mismo, en el mismo orden: detección, tabla intención → herramienta, lo que no soporta y a quién derivar, capacidades especiales (flujos guiados, presets, proporciones, límites), costo informativo y particularidades. No hace falta leer los tres si solo vas a usar uno.
+Cada uno trae lo mismo, en el mismo orden: detección, tabla intención → herramienta, lo que no soporta y a quién derivar, capacidades especiales (flujos guiados, presets, proporciones, límites), costo informativo y particularidades. No hace falta leerlos todos si solo vas a usar uno.
 
 ¿Un proveedor que no está aquí? `references/nuevo-proveedor.md` es la plantilla para documentarlo con las mismas secciones.
 
@@ -105,6 +120,8 @@ Y si la persona quiere conectar uno, dile cómo en una línea, sin pedirle la ll
 - **Higgsfield:** conector de Higgsfield en claude.ai, o la CLI `higgsfield` y `higgsfield auth login`.
 - **Magnific:** `claude mcp add --transport http magnific https://mcp.magnific.com` (entra con su cuenta por OAuth), o una llave de API exportada como `MAGNIFIC_API_KEY` (también acepta `FREEPIK_API_KEY`).
 - **OpenAI:** `OPENAI_API_KEY` exportada en su shell o en su gestor de secretos.
+- **Gratis en su PC:** ComfyUI Desktop y los flujos exportados; la guía paso a paso está en la skill `estudio-local`. Antes, `python scripts/doctor.py` le dice si su equipo da.
+- **Por uso, sin suscripción:** una cuenta en fal o Replicate y su llave exportada como `FAL_KEY` o `REPLICATE_API_TOKEN`.
 
 La llave la pone ella en su entorno. Tú nunca la pides, la ves ni la escribes.
 

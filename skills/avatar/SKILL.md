@@ -29,6 +29,8 @@ Si lo que quieren es un video con ese personaje hablando de un producto, el avat
    - **Es un personaje inventado.** No hace falta ninguna foto de nadie, pero una identidad entrenada sigue necesitando de 5 a 20 imágenes: salen de la hoja de personaje del paso 3. Ahí entrenar sobre imágenes generadas sí es lo correcto, porque no hay una cara real que respetar.
 3. **Qué proveedor vas a usar.** Pregúntale a la skill `proveedores` qué hay conectado y cuál soporta `identidad.entrenada`, `identidad.referencia` y `voz.crear`. No todos tienen las tres. Si ninguno las tiene, el avatar sigue existiendo: es la descripción, la hoja de personaje y las imágenes de referencia, y se usan con `imagen.editar` cada vez.
 
+   Si la persona quiere hacerlo sin pagar suscripción, la ruta abierta (`local` en `proveedores`) cubre `identidad.referencia` y `voz.crear`, pero no `identidad.entrenada`: ahí el personaje se sostiene con una imagen ancla muy cuidada que se pasa en cada generación. Por eso, en esa ruta, la hoja de personaje es todavía más importante.
+
 ## El proceso
 
 ### 1. Define al personaje
@@ -105,6 +107,7 @@ En `trabajo/<fecha>-avatar-<slug>/`:
 
 - `prompts.md`: el prompt del ancla y el de cada vista de la hoja, por bloques, listos para repetir en otro proveedor.
 - `costo.md`, solo si hubo gasto y el proveedor lo informa: qué se generó y cuánto costó, como nota.
+- Copia con la marca de agua en `con-marca/` (activa por defecto; el agente explica cómo cambiarla por tu logo o apagarla). Las imágenes de `marca/avatar/` no se marcan: son material de trabajo.
 
 Y en la marca, que es lo que se reutiliza:
 

@@ -1,4 +1,6 @@
-# Arquitectura de Creative Architect
+# Arquitectura de Creative Architect (edición Starbots Creative Studio)
+
+> Edición Starbots de [creative-architect](https://github.com/soyenriquerocha/creative-architect), de Enrique Rocha (@soyenriquerocha), licencia MIT. Lo añadido por Starbots está en la sección "Ruta abierta y marca de agua"; el resto es la arquitectura del original.
 
 Este documento explica cómo está armado el plugin. `docs/` no viaja con el plugin instalado, así que el contrato que las skills leen en tiempo de uso vive dentro de ellas: el vocabulario de intenciones y las capacidades especiales en `skills/proveedores/references/intenciones.md`, y las reglas en el agente y en `skills/proveedores/SKILL.md`. Si este archivo y esos se contradicen, mandan esos.
 
@@ -38,6 +40,15 @@ Al empezar un trabajo, el agente mira qué tiene conectado, en este orden:
 3. **Variables de entorno**, solo comprobando que existen (`[ -n "$VAR" ]`), **nunca** imprimiendo su valor.
 
 Las CLIs que se buscan: `higgsfield`, `higgs`, `magnific`, `freepik` (no `hf`, que choca con Hugging Face). Si hay varios, elige por intención según la tabla de fortalezas de `skills/proveedores/SKILL.md`, o usa el que la persona pida. Si no hay ninguno, el agente sigue siendo útil: entrega el prompt por bloques listo para pegar en cualquier herramienta.
+
+## Ruta abierta y marca de agua (edición Starbots)
+
+- **Proveedor `local`.** Un archivo más en la capa de proveedores (`skills/proveedores/references/local.md`), con las mismas secciones que los demás. Traduce cada intención a un flujo de ComfyUI con modelos abiertos en la PC de la persona, o a esos mismos modelos en un host por uso. Las skills de oficio no cambian de contrato: siguen hablando en intenciones.
+- **Detección.** `scripts/doctor.py` mira GPU, VRAM, ComfyUI (puertos 8188 y 8000), ffmpeg, Pillow y si existen las llaves de los hosts por uso, sin imprimirlas. Da un nivel (`local-pro`, `local-ligero`, `por-uso`).
+- **Ejecución.** `scripts/comfy.py` corre flujos en formato API exportados por la persona desde las plantillas oficiales de ComfyUI; el agente solo cambia los nodos marcados por título (`[prompt]`, `[imagen]`, `[seed]`…). El prompt va siempre en archivo, igual que en "Llamadas seguras".
+- **Catálogo y licencias.** `skills/proveedores/references/modelos-abiertos.md`; la matriz gratis local → por uso → premium vive en `intenciones.md`.
+- **Instalación y criterio.** La skill `estudio-local` guía la instalación y dice cuándo conviene pagar por uso. El agente no instala programas ni descarga modelos.
+- **Marca de agua.** `scripts/marca_agua.py` marca las piezas finales (activa por defecto; se configura o apaga en el bloque `marcaDeAgua` de `marca.json`).
 
 ## Costo: solo nota informativa
 
@@ -89,7 +100,10 @@ skills/
   ugc/                  references: brief, formatos-ugc
   animar/               references: movimiento
   clonar-anuncio/       references: anatomia, biblioteca-meta
-  proveedores/          references: intenciones, higgsfield, magnific, openai, nuevo-proveedor, costos
-docs/arquitectura.md
-README.md · LICENSE · CHANGELOG.md · .gitignore · ESTADO.md
+  proveedores/          references: intenciones, higgsfield, magnific, openai, local, modelos-abiertos, nuevo-proveedor, costos
+  estudio-local/        references: instalar, flujos-api, prompts-abiertos, cuando-pagar   (edición Starbots)
+scripts/                doctor.py · comfy.py · marca_agua.py                              (edición Starbots)
+assets/                 hero-*.svg, capturas del home, brand/ (logos Starbots)
+docs/arquitectura.md · docs/index.html · docs/styles.css
+README.md · README.en.md · LICENSE · NOTICE · THIRD_PARTY_NOTICES.md · third_party/ · CHANGELOG.md · .gitignore · ESTADO.md
 ```

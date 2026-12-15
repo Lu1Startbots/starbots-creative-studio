@@ -19,6 +19,8 @@ Si lo que quieren es animar una foto que ya tienen, eso es `animar`. Si quieren 
 
 Antes de generar nada, pregúntale a `proveedores` si el proveedor conectado soporta `video.ugc`. Algunos tienen un flujo guiado de UGC que arma el video a partir de un brief y del formato que le digas, con su propio documento de pasos, modelos y parámetros (en Higgsfield, por ejemplo, es uno solo para todos los formatos). Si lo hay, **pide ese documento antes de la primera generación**: saltárselo produce videos que salen mal y cuestan igual.
 
+Si no hay flujo guiado (pasa en la ruta abierta, `local`), el UGC se arma con intenciones sueltas: la persona del avatar (`identidad.referencia`), su voz (`voz.hablar` o `voz.crear` con permiso) y un video de esa persona hablando con ese audio (`video.ugc` tal como lo resuelva el archivo del proveedor). Es más trabajo de montaje, no menos honestidad: las reglas del final valen igual.
+
 **En lo técnico, el documento del proveedor manda sobre esta skill.** Si dice otra cosa que lo que lees aquí sobre modelos, parámetros u orden de llamadas, se hace lo que dice él: él viaja con la API y esta skill no. Lo que sigue mandando aquí son el brief, el gancho y las reglas de honestidad del final.
 
 Si no hay flujo guiado, no pasa nada: el video se compone por piezas, y `references/formatos-ugc.md` dice qué tomas lleva cada formato.
@@ -55,6 +57,7 @@ En `trabajo/<fecha>-ugc-<slug>/`:
 - `prompts.md`: el flujo usado y sus parámetros, o la lista de tomas con el prompt de cada una por bloques. Con esto se rehace una toma sin rehacer el video, en este proveedor o en otro.
 - El video o los videos, con su duración y su proporción.
 - `costo.md`, solo si hubo gasto y el proveedor lo informa: qué se generó y cuánto costó. Es nota, no requisito.
+- Copia con la marca de agua en `con-marca/` (activa por defecto; el agente explica cómo cambiarla por tu logo o apagarla).
 
 Y en el chat, tres líneas: qué se generó, con qué proveedor, y qué haría falta para la siguiente versión.
 
