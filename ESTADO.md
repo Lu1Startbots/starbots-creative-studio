@@ -1,6 +1,31 @@
-# ESTADO — Creative Architect
+# ESTADO — Starbots Creative Studio
 
-Estado: v1.0.1 publicada, con README presentable, home animado en docs/index.html y banner SVG animado (repo privado soyenriquerocha/creative-architect).
+Estado: v1.0.0-starbots armada en local, con commits locales; falta publicarla en GitHub (Lu1Startbots/starbots-creative-studio).
+
+## Edición Starbots — 2026-12-15
+
+### Qué se hizo
+- Base: copia de creative-architect 1.0.1 (commit `1ecd3b0`) de Enrique Rocha, con sus avisos de autoría intactos (NOTICE, LICENSE, bloque `marca-agua` del README, encabezados de las skills y de `docs/styles.css`).
+- Ruta abierta: proveedor `local` (`skills/proveedores/references/local.md`), catálogo `modelos-abiertos.md` con licencias verificadas en las fichas oficiales, matriz de tres rutas en `intenciones.md`, secciones Local y Por uso en `costos.md`.
+- Skill nueva `estudio-local` con cuatro referencias (instalar, flujos-api, prompts-abiertos, cuando-pagar).
+- Scripts `doctor.py`, `comfy.py`, `marca_agua.py`.
+- Integración en el agente, en `proveedores`, en la skill de entrada y en `avatar`, `ugc`, `animar` y `producto`.
+- Home y README con la marca Starbots; hero SVG; capturas nuevas; `README.en.md`; avisos de terceros.
+
+### Verificado a mano
+- `doctor.py` corrido en una PC con Windows 11, Intel Graphics y sin NVIDIA: detecta RAM, disco, ffmpeg, Pillow, ComfyUI apagado y recomienda `por-uso`.
+- `comfy.py`: `--help`, `--inspeccionar` con un flujo de prueba, el error de "JSON de interfaz", el error sin servidor, y una corrida completa contra un servidor simulado local (subida multipart, `/prompt`, `/history`, `/view`, descarga y registro). **No** se probó contra un ComfyUI real.
+- `marca_agua.py`: imagen vertical, horizontal, clara y oscura (variante automática), video MP4 con audio (sale H.264 con el audio copiado), `--desactivar` y `"activa": false` en `marca.json`. Se revisaron las salidas a ojo.
+- JSON de manifiestos y esquema de avatar cargan con `json.load`.
+
+### Pendiente
+- Probar `comfy.py` con un ComfyUI real y las plantillas oficiales (Z-Image, Qwen-Image-Edit, Wan 2.2), y la subida de audio para Wan 2.2 S2V.
+- Probar la instalación del plugin desde GitHub una vez publicado.
+- Puntos "sin verificar" anotados al final de `local.md` y `modelos-abiertos.md`.
+
+## Historia del original (creative-architect, Enrique Rocha)
+
+Estado del original: v1.0.1 publicada, con README presentable, home animado en docs/index.html y banner SVG animado (repo privado soyenriquerocha/creative-architect).
 
 ## Qué se hizo
 - 2026-10-17: análisis de `fuente/higgsfield-estudio` (v5.0.0): separado el oficio agnóstico de la capa Higgsfield. Contrato en `docs/arquitectura.md`.

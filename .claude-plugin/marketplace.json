@@ -1,24 +1,35 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
-  "name": "creative-architect",
+  "name": "starbots-creative-studio",
   "owner": {
-    "name": "Enrique Rocha",
-    "url": "https://tododeia.com"
+    "name": "Starbots (Luis Rendón)",
+    "url": "https://starbots.dev"
   },
-  "description": "Creative Architect: dirección de arte y producción de imagen y video con IA, en español.",
+  "description": "Starbots Creative Studio: dirección de arte y producción de imagen y video con IA, en español, gratis en tu PC o con tu proveedor. Basado en creative-architect de @soyenriquerocha (MIT).",
   "plugins": [
     {
-      "name": "creative-architect",
+      "name": "starbots-creative-studio",
       "source": "./",
-      "description": "Director de arte y productor de imagen y video con IA, independiente del proveedor: producto, avatar, UGC, animación y clonación de anuncios.",
+      "description": "Director de arte y productor de imagen y video con IA: producto, avatar, UGC, animación y clonación de anuncios, con ruta gratis en tu PC (ComfyUI y modelos abiertos) y marca de agua. Basado en creative-architect de @soyenriquerocha (MIT).",
       "author": {
-        "name": "Enrique Rocha",
-        "url": "https://tododeia.com"
+        "name": "Starbots (Luis Rendón)",
+        "url": "https://starbots.dev"
       },
-      "homepage": "https://tododeia.com",
+      "homepage": "https://github.com/Lu1Startbots/starbots-creative-studio",
       "license": "MIT",
       "category": "design",
-      "keywords": ["direccion-de-arte", "imagen", "video", "ugc", "producto", "avatar", "español"]
+      "keywords": [
+        "direccion-de-arte",
+        "imagen",
+        "video",
+        "ugc",
+        "producto",
+        "avatar",
+        "comfyui",
+        "open-source",
+        "starbots",
+        "español"
+      ]
     }
   ]
 }

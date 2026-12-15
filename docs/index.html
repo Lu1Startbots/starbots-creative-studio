@@ -1,25 +1,28 @@
 <!doctype html>
+<!-- Starbots Creative Studio · edición Starbots de creative-architect (Enrique Rocha, @soyenriquerocha, MIT) · https://github.com/Lu1Startbots/starbots-creative-studio -->
 <html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Creative Architect · Dirección de arte con IA para Claude Code</title>
-  <meta name="description" content="Tu director de arte y productor de imagen y video con IA, dentro de Claude Code. Funciona con Higgsfield, Magnific, OpenAI o el proveedor que tengas.">
-  <meta name="theme-color" content="#0d0b09">
+  <title>Starbots Creative Studio · Dirección de arte con IA para Claude Code</title>
+  <meta name="description" content="Tu director de arte y productor de imagen y video con IA, dentro de Claude Code. Gratis en tu PC con modelos abiertos (ComfyUI, Wan 2.2, Qwen-Image), por uso, o con Higgsfield, Magnific y OpenAI.">
+  <meta name="theme-color" content="#050307">
+  <link rel="icon" href="brand/starbots-symbol-white-64.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Figtree:wght@400;500;600&family=Martian+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="grano" aria-hidden="true"></div>
 
   <header class="barra">
-    <a class="marca" href="#inicio"><span class="marca__punto"></span>Creative Architect</a>
+    <a class="marca" href="#inicio"><img class="marca__logo" src="brand/starbots-lockup-purple-white-160.png" alt="Starbots" width="116" height="32"><span class="marca__punto"></span>Creative Studio</a>
     <nav class="barra__nav" aria-label="Secciones">
       <a href="#que-es">Qué es</a>
       <a href="#oficios">Oficios</a>
       <a href="#proveedores">Proveedores</a>
+      <a href="#local">Gratis en tu PC</a>
       <a href="#instalar" class="barra__cta">Instalar</a>
     </nav>
   </header>
@@ -44,19 +47,20 @@
       </div>
 
       <div class="hero__contenido">
-        <p class="eyebrow hero__eyebrow">Plugin para Claude Code · v1.0.1</p>
+        <p class="eyebrow hero__eyebrow">Plugin para Claude Code · v1.0.0-starbots</p>
         <h1 class="hero__titulo">
           <span class="linea"><span>Creative</span></span>
-          <span class="linea"><em>Architect</em></span>
+          <span class="linea"><em>Studio</em></span>
         </h1>
         <p class="hero__lema">Decide la imagen <em>antes</em> de escribirla.</p>
         <p class="hero__texto">
           Tu director de arte y productor de imagen y video con IA. Fotos de producto, avatares de marca,
-          UGC, animación y anuncios con estructura que ya probó funcionar, en el proveedor que tengas conectado.
+          UGC, animación y anuncios con estructura que ya probó funcionar: gratis en tu PC con modelos abiertos,
+          por uso sin suscripción, o en Higgsfield, Magnific y OpenAI.
         </p>
         <div class="hero__acciones">
-          <a class="boton boton--lleno" href="#instalar">Instalar en 30 segundos</a>
-          <a class="boton boton--linea" href="https://github.com/soyenriquerocha/creative-architect">Ver en GitHub</a>
+          <a class="boton boton--lleno" href="#instalar">Instalar</a>
+          <a class="boton boton--linea" href="https://github.com/Lu1Startbots/starbots-creative-studio">Ver en GitHub</a>
         </div>
       </div>
 
@@ -65,7 +69,7 @@
         <span class="lectura__item">f/2.8</span>
         <span class="lectura__item">luz lateral suave</span>
         <span class="lectura__item">tercio derecho</span>
-        <span class="lectura__item lectura__item--ambar">9:16</span>
+        <span class="lectura__item lectura__item--violeta">9:16</span>
       </div>
     </section>
 
@@ -77,13 +81,13 @@
         <span>Poco movimiento gana</span><span>✦</span>
         <span>El gancho se juega en 3 segundos</span><span>✦</span>
         <span>Estructura sí, contenido no</span><span>✦</span>
-        <span>Sin texto horneado</span><span>✦</span>
+        <span>Gratis en tu PC</span><span>✦</span>
         <span>Luz y composición, siempre</span><span>✦</span>
         <span>El producto real manda</span><span>✦</span>
         <span>Poco movimiento gana</span><span>✦</span>
         <span>El gancho se juega en 3 segundos</span><span>✦</span>
         <span>Estructura sí, contenido no</span><span>✦</span>
-        <span>Sin texto horneado</span><span>✦</span>
+        <span>Gratis en tu PC</span><span>✦</span>
       </div>
     </div>
 
@@ -97,15 +101,16 @@
       <div class="acerca__cuerpo">
         <div class="acerca__texto revela">
           <p>
-            Creative Architect nace de <strong>higgsfield-estudio</strong>, el plugin de Enrique Rocha para hacer UGC,
-            avatares, fotos de producto y anuncios. Ese plugin tenía dos cosas mezcladas: el <strong>oficio</strong>
-            (cómo se escribe un prompt que no sale genérico, cómo se respeta un producto real, cómo se arma un gancho)
-            y el <strong>proveedor</strong> (nombres de herramientas, modelos, un candado de créditos).
+            Starbots Creative Studio es la edición Starbots de <strong>creative-architect</strong>, el plugin de
+            Enrique Rocha (@soyenriquerocha) que separó el <strong>oficio</strong> (cómo se escribe un prompt que no sale
+            genérico, cómo se respeta un producto real, cómo se arma un gancho) del <strong>proveedor</strong>
+            (nombres de herramientas, modelos, créditos).
           </p>
           <p>
-            Aquí se separaron. Las skills piden <em>intenciones</em>, como "editar con la foto real como referencia" o
-            "video desde imagen", y una capa de proveedores las traduce a Higgsfield, Magnific, OpenAI o el que añadas.
-            El mismo criterio hoy con uno y mañana con otro.
+            Las skills piden <em>intenciones</em>, como "editar con la foto real como referencia" o "video desde imagen",
+            y una capa de proveedores las traduce. La edición Starbots añade la ruta que faltaba: <strong>modelos abiertos
+            en tu propia GPU</strong> con ComfyUI, o los mismos modelos por uso, para hacer imagen, video y avatar
+            <em>sin suscripción</em>. Y una marca de agua que puedes cambiar por tu logo o apagar.
           </p>
         </div>
 
@@ -122,7 +127,7 @@
           </div>
           <div class="capa capa--proveedor">
             <span class="capa__etiqueta">Proveedores</span>
-            <span class="capa__chips"><b>Higgsfield</b><b>Magnific</b><b>OpenAI</b><b class="vacio">+ el tuyo</b></span>
+            <span class="capa__chips"><b>Local</b><b>Por uso</b><b>Higgsfield</b><b>Magnific</b><b>OpenAI</b><b class="vacio">+ el tuyo</b></span>
           </div>
         </div>
       </div>
@@ -155,14 +160,14 @@
     <section class="seccion oficios" id="oficios">
       <div class="seccion__cabeza revela">
         <p class="eyebrow">03 — Qué incluye</p>
-        <h2>Un agente y <em>ocho</em> skills.</h2>
+        <h2>Un agente, <em>nueve</em> skills y tres scripts.</h2>
       </div>
 
       <div class="rejilla">
         <article class="tarjeta tarjeta--ancha revela">
           <span class="tarjeta__tag">agente</span>
           <h3>creative-architect</h3>
-          <p>Detecta tus proveedores, lee tu marca, enruta al oficio, escribe el prompt, genera, revisa contra el producto real y entrega con los prompts que funcionaron.</p>
+          <p>Detecta tus proveedores y tu GPU, lee tu marca, enruta al oficio, escribe el prompt, genera, revisa contra el producto real y entrega con los prompts que funcionaron y la marca de agua.</p>
           <ol class="flujo" aria-label="Orden de trabajo">
             <li>detecta</li><li>lee la marca</li><li>enruta</li><li>escribe</li><li>genera</li><li>revisa</li><li>entrega</li>
           </ol>
@@ -207,6 +212,11 @@
           <h3>Proveedores</h3>
           <p>Qué tienes conectado y cómo se dice cada intención en cada uno.</p>
         </article>
+        <article class="tarjeta tarjeta--fila revela">
+          <span class="tarjeta__tag">/estudio-local · nuevo en la edición Starbots</span>
+          <h3>Estudio local</h3>
+          <p>¿Tu PC da? Instala ComfyUI, elige modelo según tu tarjeta, exporta los flujos y decide cuándo conviene pagar por uso. Con <code>doctor.py</code>, <code>comfy.py</code> y <code>marca_agua.py</code>.</p>
+        </article>
       </div>
     </section>
 
@@ -215,11 +225,17 @@
       <div class="seccion__cabeza revela">
         <p class="eyebrow">04 — Proveedores</p>
         <h2>Funciona con lo que <em>tengas</em>.</h2>
-        <p class="seccion__bajada">Al empezar mira qué hay: conectores MCP, CLIs y variables de entorno, sin imprimir nunca una llave. Si no hay ninguno, te entrega el prompt listo para pegar.</p>
+        <p class="seccion__bajada">Al empezar mira qué hay: tu GPU y ComfyUI, conectores MCP, CLIs y variables de entorno, sin imprimir nunca una llave. Si no hay nada, te entrega el prompt listo para pegar.</p>
       </div>
 
       <div class="escaner revela">
         <span class="escaner__barrido" aria-hidden="true"></span>
+        <div class="prov prov--abierto">
+          <span class="prov__estado"><i></i>gratis</span>
+          <h3>Local y abierto</h3>
+          <p class="prov__via">ComfyUI · WanGP · por uso</p>
+          <p>Wan 2.2, Qwen-Image, Z-Image, InfiniteTalk, Chatterbox y Kokoro en tu PC, o en fal y Replicate.</p>
+        </div>
         <div class="prov">
           <span class="prov__estado"><i></i>detectado</span>
           <h3>Higgsfield</h3>
@@ -247,25 +263,50 @@
       </div>
     </section>
 
+    <!-- GRATIS EN TU PC -->
+    <section class="seccion instalar" id="local">
+      <div class="seccion__cabeza revela">
+        <p class="eyebrow">05 — Gratis en tu PC</p>
+        <h2>Sin pagar <em>suscripción</em>.</h2>
+        <p class="seccion__bajada">Modelos con pesos abiertos, en tu GPU o por uso. Antes de entregar trabajo comercial, revisa la licencia de cada modelo: está en la tabla de modelos del repo.</p>
+      </div>
+
+      <div class="instalar__cuerpo">
+        <div class="terminal revela" role="figure" aria-label="Comandos de la ruta local">
+          <div class="terminal__barra"><i></i><i></i><i></i><span>PowerShell · Terminal</span></div>
+          <pre class="terminal__cuerpo"><code><span class="t-linea t-1"><span class="t-prompt">&gt;</span> python scripts/doctor.py</span>
+<span class="t-linea t-2 t-ok"># GPU, VRAM, ComfyUI y nivel: local-pro, local-ligero o por-uso</span>
+<span class="t-linea t-3"><span class="t-prompt">&gt;</span> python scripts/comfy.py flujos/imagen-editar.json --inspeccionar</span>
+<span class="t-linea t-4"><span class="t-prompt">&gt;</span> python scripts/marca_agua.py trabajo/pieza.png<span class="cursor"></span></span></code></pre>
+        </div>
+
+        <ol class="pasos revela">
+          <li><b>Mira si tu PC da</b> con <code>doctor.py</code>. No instala ni descarga nada.</li>
+          <li><b>Instala ComfyUI Desktop</b> (Windows o Mac con Apple Silicon) o WanGP si tu tarjeta es modesta. La skill <code>estudio-local</code> te guía.</li>
+          <li><b>Exporta los flujos</b> de las plantillas oficiales en formato API. El agente los corre con <code>comfy.py</code> y marca las piezas finales.</li>
+        </ol>
+      </div>
+    </section>
+
     <!-- INSTALAR -->
     <section class="seccion instalar" id="instalar">
       <div class="seccion__cabeza revela">
-        <p class="eyebrow">05 — Instalar</p>
+        <p class="eyebrow">06 — Instalar</p>
         <h2>Dos comandos y <em>listo</em>.</h2>
       </div>
 
       <div class="instalar__cuerpo">
         <div class="terminal revela" role="figure" aria-label="Comandos de instalación dentro de Claude Code">
           <div class="terminal__barra"><i></i><i></i><i></i><span>Claude Code</span></div>
-          <pre class="terminal__cuerpo"><code><span class="t-linea t-1"><span class="t-prompt">&gt;</span> /plugin marketplace add soyenriquerocha/creative-architect</span>
-<span class="t-linea t-2"><span class="t-prompt">&gt;</span> /plugin install creative-architect@creative-architect</span>
-<span class="t-linea t-3 t-ok">✓ creative-architect 1.0.1 instalado</span>
-<span class="t-linea t-4"><span class="t-prompt">&gt;</span> /creative-architect fotos de mi crema para Meta en 4:5<span class="cursor"></span></span></code></pre>
+          <pre class="terminal__cuerpo"><code><span class="t-linea t-1"><span class="t-prompt">&gt;</span> /plugin marketplace add Lu1Startbots/starbots-creative-studio</span>
+<span class="t-linea t-2"><span class="t-prompt">&gt;</span> /plugin install starbots-creative-studio@starbots-creative-studio</span>
+<span class="t-linea t-3 t-ok"># y pide tu primera pieza</span>
+<span class="t-linea t-4"><span class="t-prompt">&gt;</span> /creative-architect fotos de mi crema para Meta en 4:5, gratis en mi PC<span class="cursor"></span></span></code></pre>
         </div>
 
         <ol class="pasos revela">
-          <li><b>Instala</b> con los dos comandos. Desde la terminal también: <code>claude plugin marketplace add soyenriquerocha/creative-architect</code> y <code>claude plugin install creative-architect@creative-architect</code>.</li>
-          <li><b>Conecta</b> un proveedor: el conector de Higgsfield en claude.ai, el MCP de Magnific o tu <code>OPENAI_API_KEY</code> en el shell. Opcional.</li>
+          <li><b>Instala</b> con los dos comandos. Desde la terminal también: <code>claude plugin marketplace add Lu1Startbots/starbots-creative-studio</code> y <code>claude plugin install starbots-creative-studio@starbots-creative-studio</code>.</li>
+          <li><b>Elige tu ruta:</b> tu GPU con ComfyUI, un host por uso, o un proveedor de pago (Higgsfield, Magnific, OpenAI). Opcional: sin ninguno recibes el prompt listo para pegar.</li>
           <li><b>Pide</b> en español normal. El agente decide el oficio, la luz y el lente.</li>
         </ol>
       </div>
@@ -274,7 +315,7 @@
     <!-- REGLAS -->
     <section class="seccion reglas">
       <div class="seccion__cabeza revela">
-        <p class="eyebrow">06 — Lo que nunca hace</p>
+        <p class="eyebrow">07 — Lo que nunca hace</p>
         <h2>Autónomo, <em>no</em> imprudente.</h2>
       </div>
       <ul class="reglas__lista">
@@ -282,15 +323,17 @@
         <li class="revela">No inventa testimonios ni experiencia que no le pasó a nadie.</li>
         <li class="revela">De la competencia toma la estructura, nunca el contenido.</li>
         <li class="revela">No compra créditos, no publica ni borra nada remoto si no se lo pides.</li>
-        <li class="revela">El costo es una nota de una línea, no un candado.</li>
+        <li class="revela">No instala programas ni descarga modelos por su cuenta.</li>
         <li class="revela">Nunca imprime ni guarda una llave.</li>
       </ul>
     </section>
   </main>
 
   <footer class="pie">
-    <p class="pie__grande">Creative <em>Architect</em></p>
-    <p>Hecho por <a href="https://tododeia.com">Enrique Rocha</a> · MIT · Basado en higgsfield-estudio v5.0.0</p>
+    <img class="pie__lockup" src="brand/starbots-lockup-purple-white-160.png" alt="Starbots" width="175" height="48">
+    <p class="pie__grande">Creative <em>Studio</em></p>
+    <p>Hecho por <a href="https://starbots.dev">Starbots</a> · starbots.dev · MIT</p>
+    <p class="pie__credito">Basado en <a href="https://github.com/soyenriquerocha/creative-architect">creative-architect</a> de <a href="https://tododeia.com">Enrique Rocha</a> (@soyenriquerocha), licencia MIT, que a su vez nace de higgsfield-estudio v5.0.0 del mismo autor.</p>
   </footer>
 </body>
 </html>

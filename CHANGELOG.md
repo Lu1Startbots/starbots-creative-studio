@@ -2,6 +2,35 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Versionado [SemVer](https://semver.org/lang/es/).
 
+## [1.0.0-starbots] — 2026-12-15
+
+Primera versión de **Starbots Creative Studio**, la edición Starbots de [creative-architect](https://github.com/soyenriquerocha/creative-architect) 1.0.1, de Enrique Rocha (@soyenriquerocha), licencia MIT. El oficio, las reglas y el contrato de intenciones del original se conservan; se añade la ruta abierta y la marca Starbots.
+
+### Añadido
+- **Ruta abierta, sin Higgsfield** (proveedor `local`):
+  - `skills/proveedores/references/local.md`: cada intención con modelos abiertos en tu PC (ComfyUI) o por uso (fal, Replicate, Runware, Modal), con lo que no está soportado y a quién derivar.
+  - `skills/proveedores/references/modelos-abiertos.md`: catálogo de modelos de imagen, video, avatar y voz (Wan 2.2, LTX-2.x, HunyuanVideo 1.5, Qwen-Image, Z-Image, FLUX.2, InfiniteTalk, MuseTalk, LatentSync, LivePortrait, Chatterbox, Kokoro) con VRAM oficial cuando existe, licencia de los pesos y condiciones de uso comercial, consultado el 2026-12-15.
+  - Matriz de tres rutas por intención (gratis local → por uso → premium) en `intenciones.md`, y secciones Local y Por uso en `costos.md`.
+- **Skill `estudio-local`**: revisar si tu PC da, instalar ComfyUI Desktop (Windows y macOS) o WanGP, elegir modelo según la VRAM, exportar flujos en formato API, prompts para modelos abiertos y cuándo conviene pagar por uso.
+- **Scripts** en `scripts/` (Python, solo biblioteca estándar salvo Pillow para imágenes; ffmpeg externo):
+  - `doctor.py`: GPU y VRAM, RAM, disco, ffmpeg, Pillow, ComfyUI en 8188/8000, llaves de hosts por uso (solo sí/no) y nivel recomendado.
+  - `comfy.py`: corre un flujo de ComfyUI en formato API inyectando prompt (desde archivo), semilla, imágenes, audio y tamaño en los nodos marcados por título, y descarga los resultados.
+  - `marca_agua.py`: marca de agua en imágenes y videos, activa por defecto, configurable en `marca.json` o por flags.
+- **Marca de agua** en las entregas (símbolo de Starbots abajo a la derecha, dentro de la zona segura), documentada en el agente, en las skills de oficio y en el README.
+- Hero SVG del README (`assets/hero-*.svg`, claro y oscuro, animado y estático), capturas nuevas del home y ejemplo de la marca de agua.
+- `README.en.md`, `NOTICE` con bloque Starbots, `THIRD_PARTY_NOTICES.md` y `third_party/licenses/`.
+
+### Cambiado
+- Agente `creative-architect`: detecta la ruta abierta, va por local o por uso cuando piden "gratis" o "sin Higgsfield", y aplica la marca de agua al entregar.
+- `proveedores/SKILL.md`: detección local, ruta abierta en la tabla de fortalezas y clave `local` en `avatar.json`.
+- Skills `creative-architect`, `avatar`, `ugc`, `animar` y `producto`: notas de la ruta abierta (siempre en intenciones) y de la marca de agua en lo que se entrega.
+- Home (`docs/index.html` y `docs/styles.css`) con la paleta y la tipografía de Starbots, la tarjeta "Local y abierto" y la sección "Gratis en tu PC". Se conserva la estructura y el encabezado de autoría del original.
+- Manifiestos: nombre `starbots-creative-studio`, autor Starbots (Luis Rendón), homepage en GitHub de Lu1Startbots y crédito al original en la descripción.
+- README reescrito con el estándar de la serie Starbots Studio.
+
+### Quitado
+- `assets/banner.svg` (banner del original), reemplazado por el hero Starbots. Las capturas `home-*.jpg` se rehicieron con el home nuevo.
+
 ## [1.0.1] - 2026-10-17
 
 Presentación. El plugin funciona igual.
