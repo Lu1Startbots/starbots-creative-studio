@@ -24,3 +24,6 @@ marca.json
 respuesta.json
 peticion.json
 prompt.txt
+
+# Flujos de ComfyUI exportados por la persona (formato API)
+flujos/
