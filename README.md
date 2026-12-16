@@ -1,76 +1,84 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/hero-dark-static.svg">
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/hero-light-static.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Starbots Creative Studio: imagen, video y avatares con IA, gratis en tu PC o con tu proveedor" src="assets/hero-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/hero-dark-en-static.svg">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/hero-light-en-static.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-en.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-en.svg">
+    <img alt="Starbots Creative Studio: AI images, video and avatars, free on your PC or with your provider" src="assets/hero-dark-en.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude_Code-plugin-7016EF?style=for-the-badge&labelColor=050307" alt="Plugin para Claude Code"></a>
-  <a href="skills/estudio-local/SKILL.md"><img src="https://img.shields.io/badge/motor-ComfyUI_%C2%B7_modelos_abiertos-A252FA?style=for-the-badge&labelColor=050307" alt="Motor: ComfyUI y modelos abiertos"></a>
-  <a href="#inicio-rápido"><img src="https://img.shields.io/badge/SO-Windows_%C2%B7_macOS-7016EF?style=for-the-badge&labelColor=050307" alt="Windows y macOS"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-A252FA?style=for-the-badge&labelColor=050307" alt="Licencia MIT"></a>
-  <a href="README.en.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol_%C2%B7_English-7016EF?style=for-the-badge&labelColor=050307" alt="Español y English"></a>
+  <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude_Code-plugin-7016EF?style=for-the-badge&labelColor=050307" alt="Claude Code plugin"></a>
+  <a href="skills/estudio-local/SKILL.md"><img src="https://img.shields.io/badge/engine-ComfyUI_%C2%B7_open_models-A252FA?style=for-the-badge&labelColor=050307" alt="Engine: ComfyUI and open models"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/OS-Windows_%C2%B7_macOS-7016EF?style=for-the-badge&labelColor=050307" alt="Windows and macOS"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-A252FA?style=for-the-badge&labelColor=050307" alt="MIT license"></a>
+  <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol_%C2%B7_English-7016EF?style=for-the-badge&labelColor=050307" alt="Spanish and English"></a>
 </p>
 
-<h3 align="center">Decide la imagen antes de escribirla. Y genérala sin pagar suscripción.</h3>
+<h3 align="center">Decide the image before you write it. And generate it without a subscription.</h3>
 
-Starbots Creative Studio es un director de arte y productor de imagen y video con IA que vive dentro de Claude Code. Hace fotos de producto con tu producto real, avatares de marca con la misma cara y la misma voz, videos UGC, animaciones y anuncios con estructura probada. Genera **gratis en tu PC** con modelos abiertos (ComfyUI con Wan 2.2, Qwen-Image, Z-Image, InfiniteTalk), **por uso** con esos mismos modelos en la GPU de otro, o en **Higgsfield, Magnific y OpenAI** si ya los pagas. Cada pieza sale con la marca de agua de Starbots, que cambias por tu logo o apagas.
+Starbots Creative Studio is an AI art director and image/video producer that lives inside Claude Code. It makes product photos from your real product, brand avatars with the same face and voice, UGC videos, animations and ads with a proven structure. It generates **for free on your PC** with open models (ComfyUI with Wan 2.2, Qwen-Image, Z-Image, InfiniteTalk), **pay-per-use** with those same models on someone else's GPU, or on **Higgsfield, Magnific and OpenAI** if you already pay for them. Every piece ships with the Starbots watermark, which you can swap for your own logo or turn off.
 
-> Basado en [creative-architect](https://github.com/soyenriquerocha/creative-architect) de Enrique Rocha (@soyenriquerocha), licencia MIT. El oficio, las reglas y la capa de proveedores son suyos; esta edición añade la ruta abierta, los scripts y la marca Starbots.
+> Based on [creative-architect](https://github.com/soyenriquerocha/creative-architect) by Enrique Rocha (@soyenriquerocha), MIT license. The craft, the rules and the provider layer are his; this edition adds the open route, the scripts and the Starbots brand.
+
+The plugin itself speaks Spanish (skills, agent and prompts are written in Spanish); it understands requests in English too.
 
 <p align="center">
-  <b><a href="#qué-hay-de-nuevo-en-la-edición-starbots">Novedades</a></b> ·
-  <b><a href="#así-se-ve">Así se ve</a></b> ·
-  <b><a href="#inicio-rápido">Inicio rápido</a></b> ·
-  <b><a href="#qué-hace">Qué hace</a></b> ·
-  <b><a href="#skills-y-comandos">Skills</a></b> ·
-  <b><a href="#requisitos-y-costos">Requisitos</a></b> ·
-  <b><a href="#marca-de-agua">Marca de agua</a></b> ·
-  <b><a href="#preguntas-frecuentes">FAQ</a></b> ·
-  <b><a href="README.en.md">English</a></b>
+  <b><a href="#whats-new-in-the-starbots-edition">What's new</a></b> ·
+  <b><a href="#see-it">See it</a></b> ·
+  <b><a href="#quick-start">Quick start</a></b> ·
+  <b><a href="#what-it-does">What it does</a></b> ·
+  <b><a href="#skills-and-commands">Skills</a></b> ·
+  <b><a href="#requirements-and-costs">Requirements</a></b> ·
+  <b><a href="#watermark">Watermark</a></b> ·
+  <b><a href="#faq">FAQ</a></b> ·
+  <b><a href="README.es.md">Español</a></b>
 </p>
 
-## Qué hay de nuevo en la edición Starbots
+## What's new in the Starbots edition
 
 | | creative-architect 1.0.1 (original) | **Starbots Creative Studio 1.0.0-starbots** |
 |---|---|---|
-| Proveedores | Higgsfield, Magnific, OpenAI o el que añadas | Lo mismo **más `local`**: modelos abiertos en tu PC o por uso |
-| Sin suscripción | Te entrega el prompt para pegar | Genera en tu GPU con ComfyUI (`comfy.py`), o paga solo lo que generas en fal, Replicate o Runware |
-| Saber si tu PC da | — | `scripts/doctor.py`: GPU, VRAM, ComfyUI y nivel recomendado |
-| Correr ComfyUI desde el agente | — | `scripts/comfy.py`: flujos oficiales en formato API, prompt desde archivo |
-| Modelos y licencias | — | Catálogo con VRAM oficial y uso comercial de cada modelo, verificado el 2026-12-15 |
-| Instalar y elegir modelo | — | Skill `/estudio-local`: ComfyUI Desktop, WanGP, modelo por VRAM, cuándo pagar |
-| Marca de agua | — | `scripts/marca_agua.py`, activa por defecto, configurable |
-| Idiomas del README | Español | Español e inglés |
-| Home | Ámbar sobre negro | Paleta y tipografía Starbots, con la sección "Gratis en tu PC" |
+| Providers | Higgsfield, Magnific, OpenAI or one you add | The same **plus `local`**: open models on your PC or pay-per-use |
+| No subscription | Gives you the prompt to paste | Generates on your GPU with ComfyUI (`comfy.py`), or pay only for what you generate on fal, Replicate or Runware |
+| Is my PC good enough? | — | `scripts/doctor.py`: GPU, VRAM, ComfyUI and a recommended tier |
+| Run ComfyUI from the agent | — | `scripts/comfy.py`: official workflows in API format, prompt read from a file |
+| Models and licenses | — | Catalog with official VRAM and commercial-use terms for each model, checked on 2026-12-15 |
+| Install and pick a model | — | `/estudio-local` skill: ComfyUI Desktop, WanGP, model by VRAM, when to pay per use |
+| Watermark | — | `scripts/marca_agua.py`, on by default, configurable |
+| README languages | Spanish | Spanish and English |
+| Landing page | Amber on black | Starbots palette and type, with a "Free on your PC" section |
 
-## Así se ve
+## See it
 
-<p align="center">
-  <a href="docs/index.html"><img src="assets/home-hero.jpg" alt="Home de Starbots Creative Studio: visor de cámara con el título Creative Studio" width="100%"></a>
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-agent-static.svg">
+  <img alt="You ask in plain words; the agent detects, reads your brand, picks the skill, writes the prompt, generates, reviews and delivers a watermarked 9:16 ad" src="assets/banner-agent.svg" width="100%">
+</picture>
 
-<p align="center">
-  <img src="assets/home-secciones.jpg" alt="El agente, las nueve skills y la tarjeta de Estudio local" width="49%">
-  <img src="assets/home-proveedores.jpg" alt="Proveedores: Local y abierto, Higgsfield, Magnific, OpenAI y el tuyo" width="49%">
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-providers-static.svg">
+  <img alt="A scan over five providers: Local and open is free, Higgsfield and OpenAI are detected, Magnific is not set and Yours is a template; keys are never printed" src="assets/banner-providers.svg" width="100%">
+</picture>
 
-<p align="center">
-  <img src="assets/ejemplo-marca-agua.jpg" alt="Dos imágenes de prueba marcadas con scripts/marca_agua.py: símbolo blanco sobre fondo oscuro y violeta sobre fondo claro" width="70%"><br>
-  <sub>Dos imágenes de prueba marcadas con <code>scripts/marca_agua.py</code>: el símbolo sale blanco sobre fondo oscuro y violeta sobre fondo claro.</sub>
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-local-static.svg">
+  <img alt="doctor.py reports your GPU, ComfyUI and a recommended tier; comfy.py generates a clip in ComfyUI that goes from noise to a sharp frame" src="assets/banner-local.svg" width="100%">
+</picture>
 
-El home vive en [`docs/index.html`](docs/index.html): HTML y CSS, sin JavaScript. Ábrelo en tu navegador.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-watermark-static.svg">
+  <img alt="The white Starbots symbol lands on a dark 9:16 video and the violet one on a light photo; changing the corner slides the mark across" src="assets/banner-watermark.svg" width="100%">
+</picture>
 
-## Inicio rápido
+There is also a landing page in [`docs/index.html`](docs/index.html): HTML and CSS, no JavaScript. Open it in your browser.
 
-### 1. Instala el plugin (dentro de Claude Code)
+## Quick start
 
-En el chat de Claude Code, en Windows o en macOS:
+### 1. Install the plugin (inside Claude Code)
+
+In the Claude Code chat, on Windows or macOS:
 
 ```text
 /plugin marketplace add Lu1Startbots/starbots-creative-studio
@@ -78,18 +86,18 @@ En el chat de Claude Code, en Windows o en macOS:
 ```
 
 <details>
-<summary>O desde una terminal</summary>
+<summary>Or from a terminal</summary>
 
 <br>
 
-**Windows** (PowerShell: tecla Windows, escribe "PowerShell", Enter):
+**Windows** (PowerShell: Windows key, type "PowerShell", Enter):
 
 ```powershell
 claude plugin marketplace add Lu1Startbots/starbots-creative-studio
 claude plugin install starbots-creative-studio@starbots-creative-studio
 ```
 
-**macOS** (Terminal: Cmd + Espacio, "Terminal"):
+**macOS** (Terminal: Cmd + Space, "Terminal"):
 
 ```bash
 claude plugin marketplace add Lu1Startbots/starbots-creative-studio
@@ -98,7 +106,7 @@ claude plugin install starbots-creative-studio@starbots-creative-studio
 
 </details>
 
-### 2. Mira si tu PC da para hacerlo gratis (terminal, en la carpeta del plugin)
+### 2. Check whether your PC can do it for free (terminal, in the plugin folder)
 
 **Windows** (PowerShell):
 
@@ -112,116 +120,116 @@ python scripts/doctor.py
 python3 scripts/doctor.py
 ```
 
-No instala ni descarga nada. Te dice tu GPU y su VRAM, si ComfyUI está abierto y un nivel: `local-pro`, `local-ligero` o `por-uso`. Si te da `local`, sigue la guía de [`/estudio-local`](skills/estudio-local/SKILL.md) para instalar ComfyUI Desktop y exportar los flujos. Si te da `por-uso`, no necesitas instalar nada pesado.
+It installs and downloads nothing. It reports your GPU and its VRAM, whether ComfyUI is running, and a tier: `local-pro`, `local-ligero` (light local) or `por-uso` (pay-per-use). If you get a local tier, follow the [`/estudio-local`](skills/estudio-local/SKILL.md) guide to install ComfyUI Desktop and export the workflows. If you get `por-uso`, you don't need to install anything heavy.
 
-### 3. Pide tu primera pieza (dentro de Claude Code)
+### 3. Ask for your first piece (inside Claude Code)
 
 ```text
-/creative-architect fotos de mi crema para un anuncio de Meta en 4:5, que se vea premium, gratis en mi PC
+/creative-architect product photos of my face cream for a Meta ad in 4:5, premium look, free on my PC
 ```
 
-Si Claude Code te muestra la skill con prefijo, es `/starbots-creative-studio:creative-architect`. Sin ningún proveedor ni GPU, igual recibes el prompt por bloques listo para pegar.
+If Claude Code shows the skill with a prefix, it is `/starbots-creative-studio:creative-architect`. With no provider and no GPU you still get the block-structured prompt, ready to paste.
 
 <details>
-<summary><b>Conectar un proveedor de pago</b> (opcional)</summary>
+<summary><b>Connect a paid provider</b> (optional)</summary>
 
 <br>
 
-| Proveedor | Cómo se conecta |
+| Provider | How to connect |
 |---|---|
-| **Higgsfield** | Conector de Higgsfield en claude.ai, o la CLI `higgsfield` y `higgsfield auth login` |
-| **Magnific** | `claude mcp add --transport http magnific https://mcp.magnific.com` (entras por OAuth). Para reiluminar o expandir por API: `MAGNIFIC_API_KEY` |
-| **OpenAI** | `OPENAI_API_KEY` en tu entorno o tu gestor de secretos |
-| **Por uso** | Cuenta en fal o Replicate y su llave como `FAL_KEY` o `REPLICATE_API_TOKEN` |
+| **Higgsfield** | Higgsfield connector on claude.ai, or the `higgsfield` CLI and `higgsfield auth login` |
+| **Magnific** | `claude mcp add --transport http magnific https://mcp.magnific.com` (OAuth sign-in). For relight or expand via API: `MAGNIFIC_API_KEY` |
+| **OpenAI** | `OPENAI_API_KEY` in your environment or secrets manager |
+| **Pay-per-use** | An account on fal or Replicate and its key as `FAL_KEY` or `REPLICATE_API_TOKEN` |
 
-Las llaves viven en tu entorno, nunca en el repo. El plugin solo comprueba que existan y jamás las imprime.
+Keys live in your environment, never in the repo. The plugin only checks that they exist and never prints them.
 
 </details>
 
-## Qué hace
+## What it does
 
-Antes de generar decide lo que un buen fotógrafo decide antes de disparar: **qué sensación** tiene que dar la imagen, **dónde mira primero** el ojo y **qué no** puede aparecer. Escribe el prompt en once bloques (concepto, sujeto, composición, luz, fondo, materiales, lente, paleta, estilo, calidad, qué evitar), genera con lo que tengas, revisa el resultado contra tu producto real y te entrega la pieza con el prompt que funcionó.
+Before generating, it decides what a good photographer decides before shooting: **what feeling** the image must give, **where the eye looks first** and **what must not** appear. It writes the prompt in eleven blocks (concept, subject, composition, light, background, materials, lens, palette, style, quality, what to avoid), generates with whatever you have, checks the result against your real product and delivers the piece together with the prompt that worked.
 
 ```text
-pedido
+request
   │
-  ├─ 1. proveedores   ¿qué hay? GPU y ComfyUI (doctor.py) · MCP · CLI · variables de entorno
-  ├─ 2. marca         marca.json y marca/avatar.json si existen
-  ├─ 3. oficio        direccion-de-arte · producto · avatar · ugc · animar · clonar-anuncio · estudio-local
-  ├─ 4. prompt        decide (sensación, foco del ojo, qué NO) y escribe por bloques
-  ├─ 5. genera        intención → local (comfy.py) · por uso · premium, con nota de costo
-  ├─ 6. revisa        antipatrones + fidelidad al producto real
-  └─ 7. entrega       trabajo/<fecha>-<oficio>-<slug>/ con prompts.md y copia con marca de agua
+  ├─ 1. providers     what's there? GPU and ComfyUI (doctor.py) · MCP · CLI · environment variables
+  ├─ 2. brand         marca.json and marca/avatar.json if present
+  ├─ 3. craft         direccion-de-arte · producto · avatar · ugc · animar · clonar-anuncio · estudio-local
+  ├─ 4. prompt        decide (feeling, eye focus, what NOT) and write in blocks
+  ├─ 5. generate      intent → local (comfy.py) · pay-per-use · premium, with a cost note
+  ├─ 6. review        anti-patterns + fidelity to the real product
+  └─ 7. deliver       trabajo/<date>-<craft>-<slug>/ with prompts.md and a watermarked copy
 ```
 
-**La ruta gratis, por intención** (detalle y licencias en [`intenciones.md`](skills/proveedores/references/intenciones.md) y [`modelos-abiertos.md`](skills/proveedores/references/modelos-abiertos.md)):
+**The free route, by intent** (details and licenses in [`intenciones.md`](skills/proveedores/references/intenciones.md) and [`modelos-abiertos.md`](skills/proveedores/references/modelos-abiertos.md)):
 
-| Quieres | Gratis en tu PC | Por uso | Premium |
+| You want | Free on your PC | Pay-per-use | Premium |
 |---|---|---|---|
-| Foto de producto con la foto real | Qwen-Image-Edit-2511 | fal, Replicate | Higgsfield, OpenAI |
-| Imagen nueva fotorrealista | Z-Image Turbo, Qwen-Image-2512 | fal, Replicate | Higgsfield, OpenAI |
-| Quitar fondo / escalar | rembg + BiRefNet / Real-ESRGAN | Hosts con esos modelos | Magnific, Higgsfield |
-| Video desde imagen | Wan 2.2 (o WanGP en GPU modestas) | fal, Replicate, Runware | Higgsfield |
-| Persona hablando con tu audio | InfiniteTalk, Wan 2.2 S2V | Hosts con esos modelos | Higgsfield |
-| Voz en off en español | Kokoro (incluso en CPU), Chatterbox | — | Higgsfield, OpenAI |
-| Cambiar el producto dentro del mismo video | Sin ruta abierta fiable | — | Higgsfield |
+| Product photo from the real photo | Qwen-Image-Edit-2511 | fal, Replicate | Higgsfield, OpenAI |
+| New photorealistic image | Z-Image Turbo, Qwen-Image-2512 | fal, Replicate | Higgsfield, OpenAI |
+| Remove background / upscale | rembg + BiRefNet / Real-ESRGAN | Hosts with those models | Magnific, Higgsfield |
+| Video from an image | Wan 2.2 (or WanGP on modest GPUs) | fal, Replicate, Runware | Higgsfield |
+| A person speaking your audio | InfiniteTalk, Wan 2.2 S2V | Hosts with those models | Higgsfield |
+| Spanish voice-over | Kokoro (even on CPU), Chatterbox | — | Higgsfield, OpenAI |
+| Swap the product inside the same video | No reliable open route | — | Higgsfield |
 
-## Skills y comandos
+## Skills and commands
 
-| Pieza | Para qué |
+| Piece | What for |
 |---|---|
-| **Agente `creative-architect`** | Detecta lo que tienes (incluida tu GPU), lee tu marca, enruta, escribe, genera, revisa y entrega con marca de agua |
-| `/creative-architect` | Entrada única: te manda al oficio correcto o te pregunta una sola cosa |
-| `/direccion-de-arte` | El prompt en once bloques: luz y lente, antipatrones, ancla de fidelidad, forma de `marca.json` |
-| `/producto` | De la foto del celular a la de catálogo, sin inventar el producto |
-| `/avatar` | La misma cara y la misma voz en todos tus videos, con consentimiento |
-| `/ugc` | Review, unboxing, try-on, tutorial: brief, gancho y honestidad |
-| `/animar` | Describe el movimiento, no la escena, y lo deja en el formato de la red |
-| `/clonar-anuncio` | Biblioteca de Anuncios de Meta, ficha de estructura y tu guion encima |
-| `/proveedores` | Qué tienes conectado y cómo se dice cada intención en cada proveedor, incluido `local` |
-| `/estudio-local` · **nuevo** | ¿Tu PC da? ComfyUI, WanGP, modelo según VRAM, flujos en formato API, cuándo pagar por uso |
+| **Agent `creative-architect`** | Detects what you have (including your GPU), reads your brand, routes, writes, generates, reviews and delivers with a watermark |
+| `/creative-architect` | Single entry point: sends you to the right craft or asks you one thing |
+| `/direccion-de-arte` | Art direction: the eleven-block prompt, light and lens, anti-patterns, fidelity anchor, `marca.json` shape |
+| `/producto` | Product: from a phone photo to a catalog shot, without inventing the product |
+| `/avatar` | Avatar: the same face and voice in all your videos, with consent |
+| `/ugc` | UGC: review, unboxing, try-on, tutorial; brief, hook and honesty |
+| `/animar` | Animate: describe the motion, not the scene, and deliver it in the network's format |
+| `/clonar-anuncio` | Clone an ad: Meta Ad Library, structure sheet and your script on top |
+| `/proveedores` | Providers: what you have connected and how each intent maps to each provider, including `local` |
+| `/estudio-local` · **new** | Local studio: is your PC enough? ComfyUI, WanGP, model by VRAM, API-format workflows, when to pay per use |
 
-| Script · **nuevo** | Qué hace | Necesita |
+| Script · **new** | What it does | Needs |
 |---|---|---|
-| [`scripts/doctor.py`](scripts/doctor.py) | Revisa GPU, VRAM, RAM, disco, ffmpeg, Pillow, ComfyUI (8188 y 8000) y recomienda nivel | Python 3 (probado con 3.12) |
-| [`scripts/comfy.py`](scripts/comfy.py) | Corre un flujo de ComfyUI en formato API: prompt desde archivo, semilla, imágenes, audio, tamaño; descarga resultados | Python 3 (probado con 3.12), ComfyUI abierto |
-| [`scripts/marca_agua.py`](scripts/marca_agua.py) | Marca de agua en imágenes y videos, sin tocar el original | Pillow; ffmpeg para video |
+| [`scripts/doctor.py`](scripts/doctor.py) | Checks GPU, VRAM, RAM, disk, ffmpeg, Pillow, ComfyUI (8188 and 8000) and recommends a tier | Python 3 (tested with 3.12) |
+| [`scripts/comfy.py`](scripts/comfy.py) | Runs a ComfyUI workflow in API format: prompt from a file, seed, images, audio, size; downloads results | Python 3 (tested with 3.12), ComfyUI running |
+| [`scripts/marca_agua.py`](scripts/marca_agua.py) | Watermarks images and videos without touching the original | Pillow; ffmpeg for video |
 
-Todos tienen `--help`. Solo usan la biblioteca estándar de Python, más Pillow para imágenes; ffmpeg va aparte. `doctor.py` y `marca_agua.py` se probaron en Windows 11; `comfy.py` se probó contra un servidor de ComfyUI simulado y su prueba con ComfyUI real está pendiente (ver [`ESTADO.md`](ESTADO.md)).
+All of them have `--help` (in Spanish). They only use the Python standard library, plus Pillow for images; ffmpeg is separate. `doctor.py` and `marca_agua.py` were tested on Windows 11; `comfy.py` was tested against a mock ComfyUI server and its test against a real ComfyUI is still pending (see [`ESTADO.md`](ESTADO.md)).
 
-## Requisitos y costos
+## Requirements and costs
 
-| Ruta | Necesitas | Cuánto cuesta |
+| Route | You need | What it costs |
 |---|---|---|
-| **Solo prompts** | Claude Code | Nada extra |
-| **Gratis en tu PC** | GPU NVIDIA (16 GB o más para video y avatar; desde 6 GB para imagen) o Mac con Apple Silicon para imagen; ComfyUI Desktop o portable; espacio para modelos (decenas de GB) | Sin costo por llamada: tiempo de GPU y luz |
-| **Por uso** | Cuenta en fal, Replicate o Runware | Pagas por imagen, segundo de video o segundo de GPU, según el host |
-| **Premium** | Higgsfield, Magnific u OpenAI | Según tu plan o créditos |
+| **Prompts only** | Claude Code | Nothing extra |
+| **Free on your PC** | NVIDIA GPU (16 GB or more for video and avatar; from 6 GB for images) or an Apple Silicon Mac for images; ComfyUI Desktop or portable; disk space for models (tens of GB) | No per-call cost: GPU time and electricity |
+| **Pay-per-use** | An account on fal, Replicate or Runware | Per image, per second of video or per GPU second, depending on the host |
+| **Premium** | Higgsfield, Magnific or OpenAI | Your plan or credits |
 
-Los niveles de VRAM son orientativos (de este plugin); la VRAM oficial de cada modelo, cuando existe, está en el catálogo. **Licencias:** no todo modelo abierto permite uso comercial. Qwen-Image-2.1 y FLUX.2 [dev] no lo permiten sin licencia aparte; LTX-2.x pide licencia paga desde US$10 M de ingresos anuales; HunyuanVideo 1.5 no vale en la UE, Reino Unido ni Corea del Sur. Revisa la fila del modelo antes de entregar trabajo comercial.
+The VRAM tiers are this plugin's rough guide; each model's official VRAM, when published, is in the catalog. **Licenses:** not every open model allows commercial use. Qwen-Image-2.1 and FLUX.2 [dev] don't without a separate license; LTX-2.x requires a paid license above US$10M in annual revenue; HunyuanVideo 1.5 does not apply in the EU, the UK or South Korea. Check the model's row before delivering commercial work.
 
-**Costo como nota, no candado.** Si el proveedor deja consultar el costo sin generar, el agente lo dice en una línea y sigue. No hay hooks. Si una pieza falla dos veces, para y te propone otro enfoque. Sin tablas de precios: cambian sin avisar.
+**Cost is a note, not a gate.** If the provider lets you check the cost without generating, the agent says it in one line and moves on. No hooks. If a piece fails twice, it stops and proposes another approach. No price tables: prices change without notice.
 
 <details>
-<summary><b>Lo que nunca hace</b></summary>
+<summary><b>What it never does</b></summary>
 
 <br>
 
-1. Comprar créditos, planes o recargas por ti.
-2. Publicar en redes o sitios si no lo pediste.
-3. Gastar tus cupos gratuitos o ilimitados sin que lo digas.
-4. Borrar, archivar, despublicar ni mover nada remoto, ni cambiar ajustes de tu cuenta, si no lo pediste con esas palabras.
-5. Tocar tus campañas de Meta: del conector de Meta solo usa la búsqueda de la Biblioteca (lectura).
+1. Buy credits, plans or top-ups for you.
+2. Publish to social networks or sites unless you asked.
+3. Spend your free or unlimited quotas without you saying so.
+4. Delete, archive, unpublish or move anything remote, or change your account settings, unless you asked in those words.
+5. Touch your Meta campaigns: from the Meta connector it only uses the Ad Library search (read-only).
 
-Además: nunca imprime ni guarda tus llaves; nunca pega el texto de un prompt dentro de un comando; no instala programas ni descarga modelos por su cuenta; solo entrena caras y clona voces de quien las presta (nunca de menores); no genera figuras públicas ni contenido sexual de personas reales; no inventa testimonios; no recomienda versiones "sin censura" de ninguna app. Las reglas valen igual en local.
+Also: it never prints or stores your keys; never pastes a prompt's text inside a command; does not install programs or download models on its own; only trains faces and clones voices of the person lending them (never minors); does not generate public figures or sexual content of real people; does not invent testimonials; does not recommend "uncensored" versions of any app. The rules apply locally too.
 
 </details>
 
-## Marca de agua
+## Watermark
 
-Las piezas finales salen con el símbolo de Starbots pequeño (9% del lado corto), con opacidad 0.6, abajo a la derecha y dentro de la zona segura. En verticales 9:16 sube por encima del texto del pie y se aleja de la columna de botones de Reels y TikTok. El original sin marca se queda al lado: la copia marcada va en `con-marca/` o con sufijo `-marca`.
+Final pieces ship with a small Starbots symbol (9% of the short side), at 0.6 opacity, bottom right and inside the safe zone. On 9:16 verticals it moves above the caption area and away from the Reels/TikTok button column. The unmarked original stays next to it: the marked copy goes into `con-marca/` or gets a `-marca` suffix.
 
-**Cambiarla por tu logo** (PNG con transparencia) o **apagarla**: en el `marca.json` de tu proyecto.
+**Swap it for your logo** (PNG with transparency) or **turn it off** in your project's `marca.json`:
 
 ```json
 {
@@ -236,7 +244,7 @@ Las piezas finales salen con el símbolo de Starbots pequeño (9% del lado corto
 }
 ```
 
-Con `"activa": false` no se marca nada. También por comando:
+With `"activa": false` nothing is marked. From the command line too:
 
 ```bash
 python scripts/marca_agua.py trabajo/x/packshot-01.png trabajo/x/video.mp4 --salida trabajo/x/con-marca
@@ -244,121 +252,121 @@ python scripts/marca_agua.py trabajo/x/foto.jpg --logo marca/mi-logo.png --posic
 python scripts/marca_agua.py trabajo/x/foto.jpg --desactivar
 ```
 
-`variante` elige el símbolo de Starbots: `auto` (en imágenes, blanco sobre fondo oscuro y violeta sobre claro; en video, blanco), `blanco` o `violeta`. O simplemente dile al agente "sin marca de agua".
+`variante` picks the Starbots symbol: `auto` (on images, white on dark backgrounds and violet on light ones; on video, white), `blanco` (white) or `violeta` (violet). Or just tell the agent "no watermark".
 
-## Estructura del repo
+## Repository layout
 
 ```text
 starbots-creative-studio/
 ├── .claude-plugin/            plugin.json · marketplace.json
 ├── agents/creative-architect.md
 ├── skills/
-│   ├── creative-architect/    entrada: /creative-architect
-│   ├── direccion-de-arte/     bloques, luz-y-lente, antipatrones, marca
+│   ├── creative-architect/    entry point: /creative-architect
+│   ├── direccion-de-arte/     blocks, light and lens, anti-patterns, brand
 │   ├── producto/ avatar/ ugc/ animar/ clonar-anuncio/
-│   ├── proveedores/           intenciones, higgsfield, magnific, openai, local, modelos-abiertos, costos
-│   └── estudio-local/         instalar, flujos-api, prompts-abiertos, cuando-pagar   (nuevo)
-├── scripts/                   doctor.py · comfy.py · marca_agua.py                  (nuevo)
-├── assets/                    hero-*.svg, capturas, ejemplo de marca de agua, brand/
+│   ├── proveedores/           intents, higgsfield, magnific, openai, local, open models, costs
+│   └── estudio-local/         install, API workflows, open-model prompts, when to pay   (new)
+├── scripts/                   doctor.py · comfy.py · marca_agua.py                     (new)
+├── assets/                    hero and animated banners (SVG), screenshots, brand/
 ├── docs/                      index.html · styles.css · arquitectura.md
-├── third_party/licenses/      licencia del original
-├── README.md · README.en.md · CHANGELOG.md · ESTADO.md
+├── third_party/licenses/      original project's license
+├── README.md (English) · README.es.md · CHANGELOG.md · ESTADO.md
 └── LICENSE · NOTICE · THIRD_PARTY_NOTICES.md
 ```
 
-En tu proyecto, el plugin usa `marca.json`, `marca/avatar.json`, `entrada/` para tus archivos, `flujos/` para los flujos de ComfyUI y `trabajo/` para lo que entrega.
+In your project the plugin uses `marca.json`, `marca/avatar.json`, `entrada/` for your files, `flujos/` for ComfyUI workflows and `trabajo/` for deliverables.
 
-## Preguntas frecuentes
+## FAQ
 
 <details>
-<summary><b>¿De verdad puedo hacer imagen y video sin pagar Higgsfield?</b></summary>
+<summary><b>Can I really do images and video without paying for Higgsfield?</b></summary>
 
 <br>
 
-Sí, si tu PC tiene una GPU que da (corre `doctor.py`). Los modelos abiertos de hoy (Wan 2.2 para video, Qwen-Image y Z-Image para imagen, InfiniteTalk para avatar que habla) corren en ComfyUI sin suscripción. Lo que pagas es luz y tiempo. Sin GPU, los mismos modelos se pagan por uso, sin suscripción. Lo que no tiene ruta abierta fiable (cambiar el producto dentro del mismo video, identidad entrenada, predicción de rendimiento) te lo dice antes.
+Yes, if your PC has a capable GPU (run `doctor.py`). Today's open models (Wan 2.2 for video, Qwen-Image and Z-Image for images, InfiniteTalk for talking avatars) run in ComfyUI with no subscription. You pay in electricity and time. Without a GPU, the same models are pay-per-use, still no subscription. Whatever has no reliable open route (swapping the product inside the same video, trained identity, performance prediction) is flagged before you start.
 
 </details>
 
 <details>
-<summary><b>¿Qué tarjeta necesito?</b></summary>
+<summary><b>Which graphics card do I need?</b></summary>
 
 <br>
 
-Orientativo: imagen desde 6 GB de VRAM con modelos cuantizados; video y avatar con comodidad desde 16 GB (24 GB mejor). WanGP anuncia algunos modelos desde 4 GB. En Mac con Apple Silicon, imagen sí; video mejor por uso. La cifra oficial de cada modelo, cuando la hay, está en el catálogo.
+Rough guide: images from 6 GB of VRAM with quantized models; video and avatars comfortably from 16 GB (24 GB is better). WanGP advertises some models from 4 GB. On Apple Silicon Macs, images yes; video is better pay-per-use. Each model's official figure, when published, is in the catalog.
 
 </details>
 
 <details>
-<summary><b>¿Puedo vender lo que genero con modelos abiertos?</b></summary>
+<summary><b>Can I sell what I generate with open models?</b></summary>
 
 <br>
 
-Depende del modelo, no del plugin. Wan 2.2, Qwen-Image-2512, Qwen-Image-Edit-2511, Z-Image, InfiniteTalk, Chatterbox y Kokoro son Apache-2.0 o MIT. Otros no permiten uso comercial o lo limitan (Qwen-Image-2.1, FLUX.2 [dev], LTX-2.x por ingresos, HunyuanVideo 1.5 por país). Está todo en [`modelos-abiertos.md`](skills/proveedores/references/modelos-abiertos.md) con el enlace a cada licencia.
+It depends on the model, not on the plugin. Wan 2.2, Qwen-Image-2512, Qwen-Image-Edit-2511, Z-Image, InfiniteTalk, Chatterbox and Kokoro are Apache-2.0 or MIT. Others forbid or limit commercial use (Qwen-Image-2.1, FLUX.2 [dev], LTX-2.x by revenue, HunyuanVideo 1.5 by country). It's all in [`modelos-abiertos.md`](skills/proveedores/references/modelos-abiertos.md) with a link to each license.
 
 </details>
 
 <details>
-<summary><b>¿El agente instala ComfyUI o descarga modelos por mí?</b></summary>
+<summary><b>Does the agent install ComfyUI or download models for me?</b></summary>
 
 <br>
 
-No. Te dice el paso exacto y lo haces tú: son instaladores y descargas de varios GB en tu disco. Tampoco instala nodos de la comunidad ni cambia ajustes de ComfyUI.
+No. It tells you the exact step and you do it: these are installers and multi-GB downloads on your disk. It doesn't install community nodes or change ComfyUI settings either.
 
 </details>
 
 <details>
-<summary><b>¿Por qué tengo que exportar los flujos de ComfyUI?</b></summary>
+<summary><b>Why do I have to export ComfyUI workflows?</b></summary>
 
 <br>
 
-Para que el flujo sea siempre el oficial que mantiene el equipo de ComfyUI para cada modelo, no uno inventado. Lo haces una vez por flujo: abres la plantilla, marcas los nodos clave en el título (`[prompt]`, `[imagen]`, `[seed]`) y usas **Export (API)**. Paso a paso en [`flujos-api.md`](skills/estudio-local/references/flujos-api.md).
+So the workflow is always the official one the ComfyUI team maintains for each model, never an invented one. You do it once per workflow: open the template, tag the key nodes in their titles (`[prompt]`, `[imagen]`, `[seed]`) and use **Export (API)**. Step by step in [`flujos-api.md`](skills/estudio-local/references/flujos-api.md).
 
 </details>
 
 <details>
-<summary><b>¿Cómo quito la marca de agua o pongo la mía?</b></summary>
+<summary><b>How do I remove the watermark or use mine?</b></summary>
 
 <br>
 
-En `marca.json`: `"marcaDeAgua": {"activa": false}` para quitarla, o `"logo": "marca/mi-logo.png"` para la tuya. También con `--desactivar` o `--logo` en `scripts/marca_agua.py`, o diciéndoselo al agente. Ver [Marca de agua](#marca-de-agua).
+In `marca.json`: `"marcaDeAgua": {"activa": false}` to remove it, or `"logo": "marca/mi-logo.png"` for yours. Also `--desactivar` or `--logo` in `scripts/marca_agua.py`, or just tell the agent. See [Watermark](#watermark).
 
 </details>
 
 <details>
-<summary><b>¿Sirve si ya pago Higgsfield, Magnific u OpenAI?</b></summary>
+<summary><b>Is it useful if I already pay for Higgsfield, Magnific or OpenAI?</b></summary>
 
 <br>
 
-Sí, igual que el original: el agente elige por intención el que mejor lo hace. La ruta abierta se suma, no reemplaza. Puedes pedir "hazlo con Higgsfield" o "hazlo en mi PC".
+Yes, just like the original: the agent picks the best one per intent. The open route adds to them, it doesn't replace them. Ask "do it with Higgsfield" or "do it on my PC".
 
 </details>
 
 <details>
-<summary><b>¿Qué pasa con mis llaves y mis archivos?</b></summary>
+<summary><b>What happens to my keys and files?</b></summary>
 
 <br>
 
-Las llaves viven en tu entorno y el plugin solo comprueba que existan. En la ruta local, tus imágenes y audios solo van a tu propio ComfyUI. Con un proveedor, solo se sube lo que señalaste para ese trabajo.
+Keys live in your environment and the plugin only checks that they exist. On the local route, your images and audio only go to your own ComfyUI. With a provider, only what you pointed at for that job is uploaded.
 
 </details>
 
-## Créditos y licencias
+## Credits and licenses
 
-- **[creative-architect](https://github.com/soyenriquerocha/creative-architect)** de **Enrique Rocha (@soyenriquerocha)** · [tododeia.com](https://tododeia.com), licencia MIT. Es la base de todo este repo: el agente, el oficio (bloques, luz y lente, antipatrones, ancla de fidelidad, recetas, brief, ganchos), las reglas y la capa de proveedores. A su vez nace de `higgsfield-estudio` v5.0.0, del mismo autor. Su aviso está en [`NOTICE`](NOTICE) y su licencia en [`third_party/licenses/`](third_party/licenses/soyenriquerocha-creative-architect.txt).
-- **Edición Starbots** (ruta abierta, `estudio-local`, scripts, marca de agua, diseño): Starbots (Luis Rendón), MIT.
-- Herramientas y modelos que se usan sin incluirse (ComfyUI, WanGP, ffmpeg, Pillow, Wan 2.2, Qwen-Image, Z-Image, InfiniteTalk, Chatterbox, Kokoro y más), con su licencia: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+- **[creative-architect](https://github.com/soyenriquerocha/creative-architect)** by **Enrique Rocha (@soyenriquerocha)** · [tododeia.com](https://tododeia.com), MIT license. It is the base of this whole repo: the agent, the craft (blocks, light and lens, anti-patterns, fidelity anchor, recipes, brief, hooks), the rules and the provider layer. It grew out of `higgsfield-estudio` v5.0.0 by the same author. His notice is in [`NOTICE`](NOTICE) and his license in [`third_party/licenses/`](third_party/licenses/soyenriquerocha-creative-architect.txt).
+- **Starbots edition** (open route, `estudio-local`, scripts, watermark, design): Starbots (Luis Rendón), MIT.
+- Tools and models that are used but not included (ComfyUI, WanGP, ffmpeg, Pillow, Wan 2.2, Qwen-Image, Z-Image, InfiniteTalk, Chatterbox, Kokoro and more), with their licenses: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-## La serie Starbots Studio
+## The Starbots Studio series
 
-| Repo | Qué hace |
+| Repo | What it does |
 |---|---|
-| [starbots-video-editor](https://github.com/Lu1Startbots/starbots-video-editor) | Editor de reels con tu estilo entrenado |
-| [starbots-motion-studio](https://github.com/Lu1Startbots/starbots-motion-studio) | Motion graphics de marca, todo local |
-| **starbots-creative-studio** (este) | Imagen, video y avatares con IA, gratis en tu PC o con tu proveedor |
+| [starbots-video-editor](https://github.com/Lu1Startbots/starbots-video-editor) | Reel editor with your trained style |
+| [starbots-motion-studio](https://github.com/Lu1Startbots/starbots-motion-studio) | Brand motion graphics, fully local |
+| **starbots-creative-studio** (this one) | AI images, video and avatars, free on your PC or with your provider |
 
-## Licencia
+## License
 
-[MIT](LICENSE). Copyright (c) 2026 Enrique Rocha (@soyenriquerocha) y Copyright (c) 2026 Starbots (Luis Rendón).
+[MIT](LICENSE). Copyright (c) 2026 Enrique Rocha (@soyenriquerocha) and Copyright (c) 2026 Starbots (Luis Rendón).
 
 <br>
 
@@ -368,7 +376,7 @@ Las llaves viven en tu entorno y el plugin solo comprueba que existan. En la rut
     <img alt="Starbots" src="assets/brand/starbots-lockup-purple-black-160.png" height="40">
   </picture>
   <br>
-  <sub>Hecho por <b>Starbots</b> · <a href="https://starbots.dev">starbots.dev</a></sub>
+  <sub>Made by <b>Starbots</b> · <a href="https://starbots.dev">starbots.dev</a></sub>
 </p>
 
 <!-- marca-agua:inicio -->

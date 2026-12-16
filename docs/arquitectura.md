@@ -105,5 +105,5 @@ skills/
 scripts/                doctor.py · comfy.py · marca_agua.py                              (edición Starbots)
 assets/                 hero-*.svg, capturas del home, brand/ (logos Starbots)
 docs/arquitectura.md · docs/index.html · docs/styles.css
-README.md · README.en.md · LICENSE · NOTICE · THIRD_PARTY_NOTICES.md · third_party/ · CHANGELOG.md · .gitignore · ESTADO.md
+README.md (inglés) · README.es.md · LICENSE · NOTICE · THIRD_PARTY_NOTICES.md · third_party/ · CHANGELOG.md · .gitignore · ESTADO.md
 ```

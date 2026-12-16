@@ -10,6 +10,7 @@ Estado: v1.0.0-starbots armada en local, con commits locales; falta publicarla e
 - Skill nueva `estudio-local` con cuatro referencias (instalar, flujos-api, prompts-abiertos, cuando-pagar).
 - Scripts `doctor.py`, `comfy.py`, `marca_agua.py`.
 - Integración en el agente, en `proveedores`, en la skill de entrada y en `avatar`, `ugc`, `animar` y `producto`.
+- 2026-12-16: README principal en inglés (español en `README.es.md`), paneles animados en inglés en «See it» y hero en inglés con movimiento.
 - Home y README con la marca Starbots; hero SVG; capturas nuevas; `README.en.md`; avisos de terceros.
 
 ### Verificado a mano

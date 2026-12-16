@@ -2,6 +2,12 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Versionado [SemVer](https://semver.org/lang/es/).
 
+## [Sin publicar] — 2026-12-16
+
+### Cambiado
+- El README principal ahora está en inglés (`README.md`); el español pasa a `README.es.md`. El bloque `marca-agua` del autor original se copia tal cual al final del README en inglés y sigue intacto en el español.
+- Sección «See it» del README con cuatro paneles SVG animados en inglés (`assets/banner-agent|providers|local|watermark.svg` + `-static`): el agente y sus pasos, la detección de proveedores, `doctor.py` + `comfy.py` y la marca de agua. Hero en inglés (`assets/hero-*-en.svg`) con un recuadro de enfoque que busca y fija.
+
 ## [1.0.0-starbots] — 2026-12-15
 
 Primera versión de **Starbots Creative Studio**, la edición Starbots de [creative-architect](https://github.com/soyenriquerocha/creative-architect) 1.0.1, de Enrique Rocha (@soyenriquerocha), licencia MIT. El oficio, las reglas y el contrato de intenciones del original se conservan; se añade la ruta abierta y la marca Starbots.
